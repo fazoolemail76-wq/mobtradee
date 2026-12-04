@@ -1,0 +1,21 @@
+{
+  "item.mobtrading.mob_trading_wand": "Mob Trading Wand",
+  "item.mobtrading.mob_trading_wand.lore1": "Right-click a mob to trade with it.",
+  "item.mobtrading.mob_trading_wand.lore2": "Works in either hand. Never harms mobs.",
+  "message.mobtrading.no_trades": "This mob has no trades!",
+  "message.mobtrading.disabled": "This mob's trades are disabled on this server.",
+  "gui.mobtrading.title": "%s's Trades",
+  "gui.mobtrading.trade": "Trade",
+  "gui.mobtrading.you_pay": "You pay",
+  "gui.mobtrading.you_get": "You get",
+  "gui.mobtrading.stock": "Stock: %s",
+  "gui.mobtrading.sold_out": "Sold out",
+  "gui.mobtrading.ready": "Ready to trade",
+  "gui.mobtrading.need_more": "Need more items",
+  "gui.mobtrading.success": "Trade complete!",
+  "gui.mobtrading.inventory_full": "Inventory full!",
+  "gui.mobtrading.missing": "Missing payment!",
+  "gui.mobtrading.out_of_stock": "Out of stock!",
+  "gui.mobtrading.random_wool": "Random wool colour",
+  "gui.mobtrading.matching_carpet": "Matching carpet"
+}

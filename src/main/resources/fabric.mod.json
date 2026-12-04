@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "mobtrading",
+  "version": "${version}",
+  "name": "Mob Trading",
+  "description": "Trade with 20 different mobs using the craftable Mob Trading Wand.",
+  "authors": ["Mob Trading"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.mobtrading.MobTradingMod"],
+    "client": ["com.mobtrading.client.MobTradingClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~26.1.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
